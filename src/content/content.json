@@ -1,0 +1,168 @@
+{
+  "brand": {
+    "name": "[Nombre Profesidfgdgonal/Marca]",
+    "tagline": "[Propuesta de Valor Única]",
+    "logoText": "[Logo]",
+    "logoImage": "https://www.almondsolutions.com/images/blog-mastercard-130324.png"
+  },
+  "seo": {
+    "title": "[Título SEO | Nombre Profesional]",
+    "description": "[Meta descripción optimizada para buscadores, máx 160 caracteres]"
+  },
+  "nav": [
+    {
+      "label": "Servicios",
+      "href": "#servicios"
+    },
+    {
+      "label": "Testimonios",
+      "href": "#testimonios"
+    },
+    {
+      "label": "Contacto",
+      "href": "#contacto"
+    }
+  ],
+  "hero": {
+    "title": "[Transformación Principal que Ofreces]",
+    "subtitle": "[Subtítulo corto explicando para quién es y qué logran con tu servicio]",
+    "trustBadge": "Confianza generada en +[N] clientes",
+    "image": "https://picsum.photos/800/600",
+    "primaryCta": {
+      "label": "Agendar Consulta",
+      "href": "#contacto"
+    },
+    "secondaryCta": {
+      "label": "Ver Soluciones",
+      "href": "#servicios"
+    }
+  },
+  "authority": {
+    "headline": "Trayectoria y Resultados",
+    "items": [
+      {
+        "label": "Años de Experiencia",
+        "value": "10+"
+      },
+      {
+        "label": "Proyectos Exitosos",
+        "value": "150+"
+      },
+      {
+        "label": "Retorno de Inversión",
+        "value": "3x"
+      },
+      {
+        "label": "Países Alcanzados",
+        "value": "12"
+      }
+    ]
+  },
+  "services": {
+    "headline": "Soluciones Estratégicas",
+    "subtitle": "Servicios diseñados para escalar tu negocio",
+    "items": [
+      {
+        "title": "[Servicio Principal 1]",
+        "description": "Descripción del problema que resuelve y el beneficio directo.",
+        "priceFrom": "Consultar",
+        "image": "https://picsum.photos/400/250?random=1"
+      },
+      {
+        "title": "[Servicio Principal 2]",
+        "description": "Descripción del problema que resuelve y el beneficio directo.",
+        "priceFrom": "Consultar",
+        "image": "https://picsum.photos/400/250?random=2"
+      },
+      {
+        "title": "[Servicio Principal 3]",
+        "description": "Descripción del problema que resuelve y el beneficio directo.",
+        "priceFrom": "Consultar",
+        "image": "https://picsum.photos/400/250?random=3"
+      }
+    ]
+  },
+  "differentials": {
+    "headline": "¿Por qué trabajar conmigo?",
+    "image": "https://picsum.photos/600/600",
+    "items": [
+      {
+        "title": "Metodología Probada",
+        "description": "Procesos estandarizados para resultados predecibles."
+      },
+      {
+        "title": "Atención Personalizada",
+        "description": "Comunicación directa sin intermediarios."
+      },
+      {
+        "title": "Enfoque en ROI",
+        "description": "Cada acción está orientada a generar retorno."
+      },
+      {
+        "title": "Garantía de Satisfacción",
+        "description": "Compromiso total con la calidad del entregable."
+      }
+    ]
+  },
+  "testimonials": {
+    "enabled": true,
+    "headline": "Lo que dicen nuestros socios",
+    "items": [
+      {
+        "name": "[Nombre Cliente 11111111]",
+        "role": "[Cargo/Empresa]",
+        "quote": "El impacto en nuestro negocio fue inmediato. Altamente recomendado por su profesionalismo.",
+        "avatar": "https://picsum.photos/100/100?random=1"
+      },
+      {
+        "name": "[Nombre Cliente 2]",
+        "role": "[Cargo/Empresa]",
+        "quote": "Una experiencia de servicio impecable de principio a fin.",
+        "avatar": "https://picsum.photos/100/100?random=2"
+      },
+      {
+        "name": "[Nombre Cliente 3332]",
+        "role": "[Cargo/Empresa]",
+        "quote": "Una experiencia de servicio impecable de principio a fin.",
+        "avatar": "https://picsum.photos/100/100?random=3"
+      },
+      {
+        "name": "[Nombre Cliente 3333333333332]",
+        "role": "[Cargo/Empresa]",
+        "quote": "Una experiencia de servicio impecable de principio a fin.",
+        "avatar": "https://picsum.photos/100/100?random=4"
+      }
+    ]
+  },
+  "finalCta": {
+    "headline": "¿Listo para el siguiente nivel?",
+    "subtitle": "Agenda una llamada exploratoria de 15 minutos sin compromiso.",
+    "button": {
+      "label": "Solicitar Llamada",
+      "href": "#contacto"
+    },
+    "backgroundImage": "https://picsum.photos/1200/400"
+  },
+  "contact": {
+    "headline": "Inicia la Conversación",
+    "subtitle": "Complete el formulario o contáctenos directamente.",
+    "whatsapp": {
+      "label": "Chat Directo",
+      "href": "https://wa.me/..."
+    },
+    "email": {
+      "label": "consultas@dominio.com",
+      "href": "mailto:consultas@dominio.com"
+    },
+    "form": {
+      "nameLabel": "Nombre Completo",
+      "emailLabel": "Correo Corporativo",
+      "messageLabel": "¿Cómo podemos ayudarte?",
+      "submitLabel": "Enviar Solicitud",
+      "successMessage": "Mensaje recibido. Nos pondremos en contacto en breve."
+    }
+  },
+  "footer": {
+    "note": "© {{year}} [Razón Social]. Todos los derechos reservados."
+  }
+}

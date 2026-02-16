@@ -1,0 +1,17 @@
+{
+    "palette": {
+        "primary": "#0f172a",
+        "secondary": "#d97706",
+        "background": "#f8fafc",
+        "paper": "#ffffff",
+        "textPrimary": "#1e293b",
+        "textSecondary": "#475569"
+    },
+    "shape": {
+        "borderRadius": 8
+    },
+    "animation": {
+        "enabled": true,
+        "subtle": true
+    }
+}

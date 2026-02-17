@@ -2,6 +2,7 @@ import React from 'react';
 import { Container, Typography, Button, Box, Stack, Chip, Grid } from '@mui/material';
 import { motion } from 'framer-motion';
 import VerifiedUserIcon from '@mui/icons-material/VerifiedUser';
+import { Plasma } from './Plasma';
 import { content, themeConfig } from '../config.ts';
 
 const Hero: React.FC = () => {
@@ -22,8 +23,18 @@ const Hero: React.FC = () => {
     const MotionGrid = animation?.enabled ? motion.div : Grid as any;
 
     return (
-        <Box sx={{ py: { xs: 8, md: 16 }, bgcolor: 'background.default', overflow: 'hidden' }}>
-            <Container maxWidth="lg">
+        <Box sx={{ py: { xs: 8, md: 16 }, bgcolor: 'background.default', overflow: 'hidden', position: 'relative' }}>
+            <Box sx={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, zIndex: 0 }}>
+                <Plasma
+                    color="#ff6b35"
+                    speed={0.6}
+                    direction="forward"
+                    scale={1.1}
+                    opacity={0.8}
+                    mouseInteractive={true}
+                />
+            </Box>
+            <Container maxWidth="lg" sx={{ position: 'relative', zIndex: 1 }}>
                 <Grid container spacing={6} alignItems="center">
                     <Grid size={{ xs: 12, md: hero.image ? 6 : 12 }} component={MotionGrid} initial={animation?.enabled ? { x: -50, opacity: 0 } : undefined} animate={animation?.enabled ? { x: 0, opacity: 1 } : undefined} transition={{ duration: 0.8, ease: "easeOut" }}>
                         <Box sx={{ textAlign: { xs: 'center', md: hero.image ? 'left' : 'center' } }}>
